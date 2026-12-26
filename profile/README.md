@@ -9,7 +9,7 @@
 
 <p align="center">
   <b>Your own IPv6 network, wherever your machines are.</b><br>
-  A small independent network, and the open source software that runs it.
+  A small independent network, and the software that runs it.
 </p>
 
 <p align="center">
@@ -37,5 +37,5 @@
 | **Android app** | The portal and the back office on a phone |
 
 <p align="center">
-  Built with <a href="https://github.com/obsidian-framework">Obsidian</a>. Young and not audited yet. MIT License.
+  Built with <a href="https://github.com/obsidian-framework">Obsidian</a>. Open by invitation.
 </p>
